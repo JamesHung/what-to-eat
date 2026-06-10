@@ -8,5 +8,5 @@
   - 常備:蛋、米
   - 可採買(前一天):法式長棍
 - **可用器具**:烤箱、電鍋(非必要不用明火鍋具)
-- **產出檔案**:`app/src/data/weekday-breakfast.js`
+- **產出檔案**:`app/public/menus/weekday-breakfast.json`
 - **備註**:冷凍食材一律前一晚移冷藏解凍;早晨時間緊湊,能前一晚備的就先備。
